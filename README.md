@@ -22,4 +22,4 @@ orders open Ky Admin.
 
 License: MIT
 
-Documentation: https://docs.kypanel.com/ · Support: https://my.kypanel.com/tickets/new
+Documentation: https://docs.kypanel.com/developers/billing/ · All integrations: https://kypanel.com/integrations/ · Support: https://my.kypanel.com/tickets/new
