@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "type": "server-manager",
+  "id": "kypanel",
+  "name": "KyPanel",
+  "version": "1.0.0",
+  "description": "Server manager for KyPanel, a web hosting control panel. Creates, suspends, unsuspends and cancels hosting accounts, changes passwords and plans, and opens the customer's panel with a one-time sign-in link.",
+  "author": { "name": "KyPanel", "url": "https://kypanel.com" },
+  "license": "MIT",
+  "homepage_url": "https://kypanel.com/integrations/",
+  "requires": { "fossbilling": ">=0.8.0", "php": ">=8.3" }
+}
